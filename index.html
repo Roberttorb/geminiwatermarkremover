@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gemini Watermark Remover – Free Video & Image Tool (No Popups, No Redirects)</title>
+  <meta name="description"
+    content="Free Gemini watermark remover for video and AI images with no popups, no popunders, and no redirects. Remove Google Gemini, Nano Banana, Flow, and Veo 3 logos cleanly in your browser with zero blur." />
+  <meta name="keywords"
+    content="gemini watermark remover, gemini logo remover, remove gemini watermark, gemini video watermark remover, gemini watermark remover free, no popup gemini watermark remover, no redirect watermark remover, no popunder watermark remover, ad free gemini watermark remover, remove gemini watermark from video, google flow watermark remover, gemini omni watermark remover, nano banana watermark remover, veo 3 watermark remover" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="Atheriot" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Gemini Remover" />
+  <link rel="canonical" href="https://geminiwatermarkremover.atheriot.com/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://geminiwatermarkremover.atheriot.com/" />
+  <meta property="og:title" content="Gemini Watermark Remover – Free Video & Image Tool (No Popups, No Redirects)" />
+  <meta property="og:description"
+    content="Remove Google Gemini watermarks from video and AI images online with zero blur, no popups, no popunders, and no redirects. 100% private client-side processing." />
+  <meta property="og:image" content="https://geminiwatermarkremover.atheriot.com/assets/logo.webp" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://geminiwatermarkremover.atheriot.com/" />
+  <meta name="twitter:title" content="Gemini Watermark Remover – Free Video & Image Tool (No Popups, No Redirects)" />
+  <meta name="twitter:description"
+    content="Remove Google Gemini watermarks from video and AI images online with zero blur, no popups, no popunders, and no redirects. 100% private client-side processing." />
+  <meta name="twitter:image" content="https://geminiwatermarkremover.atheriot.com/assets/logo.webp" />
+  <meta name="twitter:image:alt" content="Free Gemini Watermark Remover – No Popups, No Redirects" />
+
+  <!-- Performance Resource Hints & Font Preconnects -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://code.iconify.design" />
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+  <script defer src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <script defer src="main.js"></script>
+</head>
+
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <a href="./" class="brand" title="Gemini Watermark Remover">
+        <img src="./assets/logo.webp" alt="Gemini Watermark Remover Logo" width="42" height="42" decoding="async"
+          fetchpriority="high" style="object-fit: cover;" />
+        <div class="brand-text">
+          <span class="brand-title">Gemini Watermark Remover</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#panel-image" class="nav-link" id="nav-link-image">Image Remover</a>
+        <a href="#panel-video" class="nav-link" id="nav-link-video">Video Remover</a>
+        <a href="#how-it-works" class="nav-link">How it Works</a>
+        <a href="#models-showcase" class="nav-link">Models</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <!-- Hamburger Menu Toggle Button (Mobile Only) -->
+      <button type="button" id="mobile-menu-btn" class="mobile-menu-toggle" aria-label="Toggle navigation menu"
+        aria-expanded="false">
+        <iconify-icon icon="ph:list-bold" class="icon-hamburger" width="22"></iconify-icon>
+        <iconify-icon icon="ph:x-bold" class="icon-close hidden" width="22"></iconify-icon>
+      </button>
+
+      <div id="header-actions" class="header-actions">
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav-links">
+          <a href="#panel-image" class="mobile-nav-link">
+            <iconify-icon icon="ph:image-bold" width="18"></iconify-icon>
+            <span>Image Remover</span>
+          </a>
+          <a href="#panel-video" class="mobile-nav-link" id="mobile-nav-link-video">
+            <iconify-icon icon="ph:video-bold" width="18"></iconify-icon>
+            <span>Video Remover</span>
+          </a>
+          <a href="#models-showcase" class="mobile-nav-link">
+            <iconify-icon icon="ph:cpu-bold" width="18"></iconify-icon>
+            <span>Supported Models</span>
+          </a>
+          <a href="#how-it-works" class="mobile-nav-link">
+            <iconify-icon icon="ph:info-bold" width="18"></iconify-icon>
+            <span>How it Works</span>
+          </a>
+          <a href="#guide" class="mobile-nav-link">
+            <iconify-icon icon="ph:book-open-bold" width="18"></iconify-icon>
+            <span>Removal Guide</span>
+          </a>
+          <a href="#comparison" class="mobile-nav-link">
+            <iconify-icon icon="ph:git-diff-bold" width="18"></iconify-icon>
+            <span>Comparison</span>
+          </a>
+          <a href="#features" class="mobile-nav-link">
+            <iconify-icon icon="ph:shield-check-bold" width="18"></iconify-icon>
+            <span>Features</span>
+          </a>
+          <a href="#faq" class="mobile-nav-link">
+            <iconify-icon icon="ph:question-bold" width="18"></iconify-icon>
+            <span>FAQ</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <div class="hero-section">
+      <h1 class="hero-title">Free Gemini Watermark Remover & Logo Remover</h1>
+      <p class="hero-description">
+        The cleanest way to <strong>remove Gemini watermark from video</strong> and AI images online—with
+        <strong>no popups, no popunders, and no redirects</strong>. Unblend visible logos frame-by-frame in your
+        browser with zero blur and original quality.
+      </p>
+      <div class="hero-badges">
+        <span class="hero-badge-pill"><iconify-icon icon="ph:sparkle-bold" width="15"
+            style="color: #059669;"></iconify-icon> No Popups or Redirects</span>
+        <span class="hero-badge-pill"><iconify-icon icon="ph:image-square-bold" width="15"
+            style="color: #2563eb;"></iconify-icon> Gemini & Nano Banana Images</span>
+        <a href="#panel-video" class="hero-badge-pill hero-badge-link" id="hero-badge-video-link"><iconify-icon
+            icon="ph:video-camera-bold" width="15" style="color: #7c3aed;"></iconify-icon> Gemini Video Watermark
+          Remover</a>
+        <span class="hero-badge-pill"><iconify-icon icon="ph:shield-check-bold" width="15"
+            style="color: #0d9488;"></iconify-icon> 100% Private & Lossless</span>
+      </div>
+    </div>
+
+    <!-- Left Decorative Background Frame -->
+    <div class="hero-bg-frame-container left" aria-hidden="true">
+      <div class="hero-bg-frame">
+        <img src="./assets/bg1.webp" alt="" class="hero-bg-img" width="250" height="250" loading="lazy" decoding="async"
+          fetchpriority="low" />
+      </div>
+    </div>
+
+    <!-- Right Decorative Background Frame -->
+    <div class="hero-bg-frame-container right" aria-hidden="true">
+      <div class="hero-bg-frame">
+        <img src="./assets/bg2.webp" alt="" class="hero-bg-img" width="350" height="350" loading="lazy" decoding="async"
+          fetchpriority="low" />
+      </div>
+    </div>
+
+    <!-- Tab Switcher -->
+    <div class="tab-container">
+      <button type="button" id="tab-image" class="tab-btn active">
+        <iconify-icon icon="ph:image-bold" width="18"></iconify-icon>
+        <span>Image Remover</span>
+      </button>
+      <button type="button" id="tab-video" class="tab-btn">
+        <iconify-icon icon="ph:video-bold" width="18"></iconify-icon>
+        <span>Video Remover</span>
+      </button>
+    </div>
+
+    <!-- Image Removal Panel -->
+    <section id="panel-image" class="card">
+      <div id="img-dropzone" class="dropzone">
+        <div class="dropzone-icon">
+          <iconify-icon icon="ph:upload-simple-bold"></iconify-icon>
+        </div>
+        <p class="dropzone-title">Upload or drag your Gemini or Nano Banana Image</p>
+        <p class="dropzone-sub">Supports PNG, JPG, WebP</p>
+        <input id="img-input" type="file" accept="image/*" class="hidden" />
+      </div>
+
+      <!-- Image Staging Card (After Upload, Before Tuner) -->
+      <div id="img-staging-card" class="staging-card hidden">
+        <div class="checker staging-preview-box">
+          <img id="img-staging-preview" src="" alt="Uploaded Gemini Image" />
+        </div>
+        <div class="staging-meta">
+          <p id="img-staging-filename" class="staging-filename"></p>
+          <p id="img-staging-dims" class="staging-dims"></p>
+        </div>
+        <div class="staging-actions">
+          <button id="btn-img-auto-detect" type="button" class="btn btn-primary">
+            <iconify-icon icon="ph:sparkle-bold" width="18"></iconify-icon>
+            <span>Try Auto Detect</span>
+          </button>
+          <button id="btn-img-change-file" type="button" class="btn btn-secondary text-xs">
+            <iconify-icon icon="ph:arrows-clockwise" width="16"></iconify-icon>
+            <span>Change Image</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Image Tuner & Live Preview Container -->
+      <div id="img-tuner-container" class="tuner-container hidden">
+        <div id="img-detect-badge" class="detect-badge hidden"></div>
+        <div class="tuner-preview-row">
+          <div class="tuner-canvas-box main-box">
+            <span class="canvas-title">
+              <iconify-icon icon="ph:frame-corners" width="14"></iconify-icon>
+              Preview (Full Frame)
+            </span>
+            <div class="canvas-wrapper">
+              <canvas id="img-main-canvas"></canvas>
+            </div>
+          </div>
+          <div class="tuner-canvas-box zoom-box">
+            <div class="zoom-card">
+              <span class="canvas-title text-blue-600">
+                <iconify-icon icon="ph:magnifying-glass-plus" width="14"></iconify-icon>
+                Zoomed Original
+              </span>
+              <div class="canvas-wrapper">
+                <canvas id="img-zoom-canvas" width="200" height="200"></canvas>
+              </div>
+            </div>
+            <div class="zoom-card">
+              <span class="canvas-title text-green-600">
+                <iconify-icon icon="ph:check-circle" width="14"></iconify-icon>
+                Zoomed Cleaned
+              </span>
+              <div class="canvas-wrapper">
+                <canvas id="img-zoom-cleaned-canvas" width="200" height="200"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Select Model Presets -->
+        <div class="tuner-preset-row">
+          <span class="tuner-preset-label">Model Preset:</span>
+          <div class="tuner-preset-buttons">
+            <button type="button" class="btn-preset active" data-preset="new" id="btn-preset-img-nano">
+              <iconify-icon icon="ph:sparkle-bold"></iconify-icon> Gemini / Nano Banana (Adaptive)
+            </button>
+            <button type="button" class="btn-preset" data-preset="classic" id="btn-preset-img-classic">
+              <iconify-icon icon="ph:corners-out"></iconify-icon> Classic Corner (Fixed)
+            </button>
+          </div>
+        </div>
+
+        <div class="tuner-sliders mt-2">
+          <div class="slider-group">
+            <div class="tuner-slider-label">
+              <span>Strength (Gain)</span>
+              <span id="lbl-img-gain">0.60x</span>
+            </div>
+            <input type="range" id="slider-img-gain" min="0.1" max="3" step="0.05" value="0.6" />
+          </div>
+          <div class="slider-group">
+            <div class="tuner-slider-label">
+              <span>Size Scale</span>
+              <span id="lbl-img-scale">1.00x</span>
+            </div>
+            <input type="range" id="slider-img-scale" min="0.5" max="2" step="0.05" value="1.0" />
+          </div>
+          <div class="slider-group">
+            <div class="tuner-slider-label">
+              <span>Position X</span>
+              <span id="lbl-img-offset-x">-128px</span>
+            </div>
+            <input type="range" id="slider-img-offset-x" min="-250" max="150" step="1" value="-128" />
+          </div>
+          <div class="slider-group">
+            <div class="tuner-slider-label">
+              <span>Position Y</span>
+              <span id="lbl-img-offset-y">-128px</span>
+            </div>
+            <input type="range" id="slider-img-offset-y" min="-250" max="150" step="1" value="-128" />
+          </div>
+        </div>
+
+        <div class="tuner-actions">
+          <button id="btn-img-change-file-tuner" class="btn btn-secondary text-xs" type="button">
+            <iconify-icon icon="ph:arrows-clockwise"></iconify-icon> Change Image
+          </button>
+          <button id="btn-img-reset-sliders" class="btn btn-secondary text-xs" type="button">
+            <iconify-icon icon="ph:arrow-counter-clockwise"></iconify-icon> Reset Sliders
+          </button>
+          <button id="btn-img-export" class="btn btn-primary" type="button">
+            <iconify-icon icon="ph:eraser"></iconify-icon> Remove & Export Image
+          </button>
+        </div>
+      </div>
+
+      <div id="img-results" class="hidden mt-4"></div>
+    </section>
+
+    <!-- Video Removal Panel -->
+    <section id="panel-video" class="card hidden">
+      <div id="video-dropzone" class="dropzone">
+        <div class="dropzone-icon">
+          <iconify-icon icon="ph:video-bold"></iconify-icon>
+        </div>
+        <p class="dropzone-title">Upload or drag a Gemini Omni, Google Flow, or Veo video</p>
+        <p class="dropzone-sub">Supports MP4, WebM, MOV</p>
+        <input id="video-input" type="file" accept="video/*" class="hidden" />
+      </div>
+
+      <!-- Video Staging Card (After Upload, Before Tuner) -->
+      <div id="video-staging-card" class="staging-card hidden">
+        <div class="checker staging-preview-box">
+          <img id="video-staging-preview" src="" alt="Uploaded Video Preview" />
+        </div>
+        <div class="staging-meta">
+          <p id="video-staging-filename" class="staging-filename"></p>
+          <p id="video-staging-dims" class="staging-dims"></p>
+        </div>
+        <div class="staging-actions">
+          <button id="btn-video-auto-detect" type="button" class="btn btn-primary">
+            <iconify-icon icon="ph:sparkle-bold" width="18"></iconify-icon>
+            <span>Try Auto Detect</span>
+          </button>
+          <button id="btn-video-change-file" type="button" class="btn btn-secondary text-xs">
+            <iconify-icon icon="ph:arrows-clockwise" width="16"></iconify-icon>
+            <span>Change Video</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Video Tuner & Live Preview Container -->
+      <div id="video-tuner-container" class="tuner-container hidden">
+        <div id="video-detect-badge" class="detect-badge hidden"></div>
+        <div class="tuner-preview-row">
+          <div class="tuner-canvas-box main-box">
+            <span class="canvas-title">
+              <iconify-icon icon="ph:frame-corners" width="14"></iconify-icon>
+              Preview (Full Frame)
+            </span>
+            <div class="canvas-wrapper">
+              <canvas id="video-main-canvas"></canvas>
+            </div>
+          </div>
+          <div class="tuner-canvas-box zoom-box">
+            <div class="zoom-card">
+              <span class="canvas-title text-blue-600">
+                <iconify-icon icon="ph:magnifying-glass-plus" width="14"></iconify-icon>
+                Zoomed Original
+              </span>
+              <div class="canvas-wrapper">
+                <canvas id="video-zoom-canvas" width="200" height="200"></canvas>
+              </div>
+            </div>
+            <div class="zoom-card">
+              <span class="canvas-title text-green-600">
+                <iconify-icon icon="ph:check-circle" width="14"></iconify-icon>
+                Zoomed Cleaned
+              </span>
+              <div class="canvas-wrapper">
+                <canvas id="video-zoom-cleaned-canvas" width="200" height="200"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Select Video Model Presets -->
+        <div class="tuner-preset-row">
+          <span class="tuner-preset-label">Model Preset:</span>
+          <div class="tuner-preset-buttons">
+            <button type="button" class="btn-preset active" data-preset="veo" id="btn-preset-vid-omni">
+              <iconify-icon icon="ph:video-camera-bold"></iconify-icon> Gemini Omni & Flow (Adaptive)
+            </button>
+            <button type="button" class="btn-preset" data-preset="corner" id="btn-preset-vid-veo">
+              <iconify-icon icon="ph:corners-out"></iconify-icon> Veo (Corner)
+            </button>
+            <button type="button" class="btn-preset" data-preset="sparkle" id="btn-preset-vid-sparkle">
+              <iconify-icon icon="ph:sparkle-bold"></iconify-icon> Standard Sparkle
+            </button>
+          </div>
+        </div>
+
+        <div class="tuner-sliders mt-2">
+          <div class="slider-group">
+            <div class="tuner-slider-label">
+              <span>Strength (Gain)</span>
+              <span id="lbl-video-gain">0.60x</span>
+            </div>
+            <input type="range" id="slider-video-gain" min="0.1" max="3" step="0.05" value="0.6" />
+          </div>
+          <div class="slider-group">
+            <div class="tuner-slider-label">
+              <span>Size Scale</span>
+              <span id="lbl-video-scale">1.00x</span>
+            </div>
+            <input type="range" id="slider-video-scale" min="0.5" max="2" step="0.05" value="1.0" />
+          </div>
+          <div class="slider-group">
+            <div class="tuner-slider-label">
+              <span>Position X</span>
+              <span id="lbl-video-offset-x">-24px</span>
+            </div>
+            <input type="range" id="slider-video-offset-x" min="-150" max="150" step="1" value="-24" />
+          </div>
+          <div class="slider-group">
+            <div class="tuner-slider-label">
+              <span>Position Y</span>
+              <span id="lbl-video-offset-y">-24px</span>
+            </div>
+            <input type="range" id="slider-video-offset-y" min="-150" max="150" step="1" value="-24" />
+          </div>
+        </div>
+
+        <div class="tuner-actions">
+          <button id="btn-video-change-file-tuner" class="btn btn-secondary text-xs" type="button">
+            <iconify-icon icon="ph:arrows-clockwise"></iconify-icon> Change Video
+          </button>
+          <button id="btn-video-reset-sliders" class="btn btn-secondary text-xs" type="button">
+            <iconify-icon icon="ph:arrow-counter-clockwise"></iconify-icon> Reset Sliders
+          </button>
+          <button id="btn-video-export" class="btn btn-primary" type="button">
+            <iconify-icon icon="ph:eraser"></iconify-icon> Remove & Export Video MP4
+          </button>
+        </div>
+      </div>
+
+      <!-- Processing Progress -->
+      <div id="video-status" class="hidden mt-4 text-center">
+        <p class="mb-2">Cleaning & Encoding Video...</p>
+        <div class="progress-bar-container">
+          <div id="video-progress-bar" class="progress-bar-fill"></div>
+        </div>
+        <p id="video-progress-text" class="progress-text">0%</p>
+      </div>
+
+      <div id="video-results" class="hidden mt-4"></div>
+    </section>
+
+    <!-- How It Works Step-by-Step Section -->
+    <section id="how-it-works" class="how-it-works-section">
+      <h2 class="section-title">How to Remove Gemini Watermark</h2>
+      <p class="guide-subtitle" style="margin-bottom: 2rem;">
+        Whether you want to <strong>remove Gemini watermark from video</strong> or clean Google Gemini AI photos, follow
+        these 3 simple steps to unblend visible logos cleanly with zero blur.
+      </p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-badge">1</div>
+          <div class="step-icon">
+            <iconify-icon icon="ph:upload-simple" width="26"></iconify-icon>
+          </div>
+          <h3 class="step-title">Upload Media</h3>
+          <p class="step-desc">
+            Select or drag & drop your Google Gemini image or Veo 3 / Google Flow video into the remover.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-badge">2</div>
+          <div class="step-icon">
+            <iconify-icon icon="ph:sliders-horizontal" width="26"></iconify-icon>
+          </div>
+          <h3 class="step-title">Adjust & Align</h3>
+          <p class="step-desc">
+            Fine-tune the size and position sliders. Use the dual zoomed preview corners for pixel-perfect logo
+            alignment.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-badge">3</div>
+          <div class="step-icon">
+            <iconify-icon icon="ph:download-simple" width="26"></iconify-icon>
+          </div>
+          <h3 class="step-title">Export Clean Media</h3>
+          <p class="step-desc">
+            Click Remove & Export to download your clean, watermark-free file locally with zero quality loss.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before & After Comparison Section -->
+    <section id="comparison" class="comparison-section">
+      <div class="comparison-layout">
+        <div class="comparison-content">
+          <h2 class="comparison-title">Before & After: Gemini Watermark & Logo Remover</h2>
+          <p class="comparison-subtitle">
+            Instead of blurry AI inpainting, our <strong>Gemini logo remover</strong> uses <strong>exact mathematical
+              alpha unblending</strong> to subtract the transparent Gemini watermark mask pixel-by-pixel—restoring 100%
+            of your original image quality.
+          </p>
+        </div>
+
+        <div class="comparison-media">
+          <div class="comparison-card">
+            <span class="comparison-badge badge-before">
+              <iconify-icon icon="ph:x-circle" width="14"></iconify-icon> Before
+            </span>
+            <div class="comparison-img-wrapper checker">
+              <img src="./assets/before.webp" alt="Google Gemini image with visible watermark logo before removal"
+                width="400" height="400" loading="lazy" decoding="async" />
+            </div>
+          </div>
+
+          <div class="comparison-card">
+            <span class="comparison-badge badge-after">
+              <iconify-icon icon="ph:check-circle" width="14"></iconify-icon> After
+            </span>
+            <div class="comparison-img-wrapper checker">
+              <img src="./assets/after.webp"
+                alt="Clean Google Gemini image after watermark and logo removal with zero quality loss" width="400"
+                height="400" loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gemini Watermark Methods Guide -->
+    <section id="guide" class="guide-section">
+      <div class="guide-header">
+        <h2 class="section-title">How to Remove Google Gemini Watermark & Logo</h2>
+        <p class="guide-subtitle">
+          Clean visible corner logos from AI images and videos locally in your browser while preserving original pixel
+          clarity.
+        </p>
+      </div>
+
+      <div class="methods-grid">
+        <!-- Card 1: Gemini Image Watermark Removal -->
+        <div class="method-card featured-method">
+          <div class="method-badge tool-badge">
+            <iconify-icon icon="ph:image-bold" width="14"></iconify-icon>
+            Method 1: Gemini Images (Imagen 3 & Nano Banana)
+          </div>
+          <h3 class="method-title">Remove Sparkle Logo from Gemini Photos</h3>
+          <p class="method-desc">
+            Instantly unblend transparent corner watermarks from Imagen 3 photos, Gemini chat generations, and Nano
+            Banana illustrations without blurry AI inpainting.
+          </p>
+
+          <ol class="method-steps">
+            <li class="method-step-item">
+              <span class="step-num-pill">1</span>
+              <div class="step-text">
+                <strong>Upload Image:</strong> Drag & drop your Gemini image (PNG, JPG, or WebP) into the image
+                remover above.
+              </div>
+            </li>
+            <li class="method-step-item">
+              <span class="step-num-pill">2</span>
+              <div class="step-text">
+                <strong>Instant Alpha Unblending:</strong> Our engine applies mathematical reverse-alpha subtraction to
+                reconstruct original pixel values under the logo.
+              </div>
+            </li>
+            <li class="method-step-item">
+              <span class="step-num-pill">3</span>
+              <div class="step-text">
+                <strong>Download Lossless File:</strong> Preview the split-screen zoom comparison and export your clean,
+                full-resolution image directly to your device.
+              </div>
+            </li>
+          </ol>
+
+          <div class="method-action">
+            <a href="#panel-image" class="btn btn-primary method-btn">
+              <iconify-icon icon="ph:arrow-up-bold" width="16"></iconify-icon>
+              <span>Clean Your Image Watermarks</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Gemini & Veo Video Watermark Removal -->
+        <div class="method-card featured-method">
+          <div class="method-badge video-badge-card">
+            <iconify-icon icon="ph:video-camera-bold" width="14"></iconify-icon>
+            Method 2: Gemini & Veo Videos (Flow, Omni, Veo 3)
+          </div>
+          <h3 class="method-title">Clean Watermarks from Gemini AI Video Clips</h3>
+          <p class="method-desc">
+            Frame-by-frame hardware-accelerated watermark removal for Google Flow, Gemini Omni multimodal clips, and Veo
+            3 videos with 100% original audio preservation.
+          </p>
+
+          <ol class="method-steps">
+            <li class="method-step-item">
+              <span class="step-num-pill">1</span>
+              <div class="step-text">
+                <strong>Upload AI Video:</strong> Drop your MP4, WebM, or MOV clip into our high-performance Video
+                Remover tab.
+              </div>
+            </li>
+            <li class="method-step-item">
+              <span class="step-num-pill">2</span>
+              <div class="step-text">
+                <strong>WebCodecs GPU Processing:</strong> High-speed in-browser decoding cleans every video frame
+                without server lag or quality compression.
+              </div>
+            </li>
+            <li class="method-step-item">
+              <span class="step-num-pill">3</span>
+              <div class="step-text">
+                <strong>Export Clean HD Video:</strong> Download your finished watermark-free video with pristine visual
+                clarity and original multi-track audio intact.
+              </div>
+            </li>
+          </ol>
+
+          <div class="method-action">
+            <a href="#panel-video" class="btn btn-primary method-btn">
+              <iconify-icon icon="ph:play-bold" width="16"></iconify-icon>
+              <span>Clean Your Video Watermarks</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SynthID vs Visible Watermark Callout Box -->
+      <div class="synthid-card">
+        <div class="synthid-header">
+          <div>
+            <h4 class="synthid-title">Visible Gemini Logo vs SynthID Digital Watermark</h4>
+            <p class="synthid-sub">Understanding Google's two-layer AI protection mechanism</p>
+          </div>
+        </div>
+        <div class="synthid-grid">
+          <div class="synthid-col">
+            <strong class="synthid-col-title"><iconify-icon icon="ph:eye-bold" width="16"></iconify-icon> 1. Visible
+              Gemini Logo</strong>
+            <p>The semi-transparent white 4-point sparkle logo rendered in the corner of images and Veo videos. This is
+              what our visual cleanup tool removes mathematically with zero quality loss.</p>
+          </div>
+          <div class="synthid-col">
+            <strong class="synthid-col-title"><iconify-icon icon="ph:fingerprint-bold" width="16"></iconify-icon> 2.
+              SynthID (Imperceptible Watermark)</strong>
+            <p>An invisible cryptographic watermark developed by Google DeepMind embedded directly into image pixel
+              noise and audio tracks for AI detection. It does not affect visual appearance and is not targeted by this
+              tool.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supported Google AI Models & Media Showcase Section -->
+    <section id="models-showcase" class="models-section">
+      <div class="models-header">
+        <h2 class="section-title">Supported Google AI Models & Media</h2>
+        <p class="models-subtitle">
+          Our browser-based mathematical unblending engine is custom-calibrated for visible watermarks across Google's
+          entire generative media lineup.
+        </p>
+      </div>
+
+      <div class="models-grid">
+        <!-- Model 1: Gemini Nano Banana -->
+        <div class="model-card">
+          <div class="model-card-header">
+            <div class="model-badge badge-image">
+              <iconify-icon icon="ph:image-square-bold" width="16"></iconify-icon> AI Image Model
+            </div>
+            <span class="model-format-tag">PNG · JPG · WebP</span>
+          </div>
+          <h3 class="model-name">Google Gemini "Nano Banana"</h3>
+          <p class="model-desc">
+            Known throughout creator communities as "Nano Banana," Google's conversational Gemini image generation
+            engine embeds a semi-transparent 4-point sparkle watermark in the corner. Our tool reverses the exact alpha
+            blending formula to recover 100% original pixel clarity.
+          </p>
+          <ul class="model-features">
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Adaptive inset & corner watermark support</li>
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Zero blur, zero AI hallucination</li>
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Instant lossless PNG download</li>
+          </ul>
+        </div>
+
+        <!-- Model 2: Google Flow -->
+        <div class="model-card">
+          <div class="model-card-header">
+            <div class="model-badge badge-video">
+              <iconify-icon icon="ph:film-slate-bold" width="16"></iconify-icon> AI Creative Studio
+            </div>
+            <span class="model-format-tag">MP4 · WebM · MOV</span>
+          </div>
+          <h3 class="model-name">Google Flow Studio Videos</h3>
+          <p class="model-desc">
+            Google Flow is the creative workspace for directing scenes, combining Veo video generation and audio tracks.
+            Flow exports carry visible corner logos that can distract from your creative vision. We clean every frame
+            locally in your browser.
+          </p>
+          <ul class="model-features">
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Frame-by-frame mathematical unblending</li>
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Hardware-accelerated WebCodecs processing</li>
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> 100% original audio preservation</li>
+          </ul>
+        </div>
+
+        <!-- Model 3: Gemini Omni -->
+        <div class="model-card">
+          <div class="model-card-header">
+            <div class="model-badge badge-video">
+              <iconify-icon icon="ph:video-camera-bold" width="16"></iconify-icon> Multimodal Video
+            </div>
+            <span class="model-format-tag">MP4 · WebM · MOV</span>
+          </div>
+          <h3 class="model-name">Gemini Omni Video Generations</h3>
+          <p class="model-desc">
+            Google DeepMind's native multimodal Gemini Omni models deliver "Any-Input-to-Video" capabilities and
+            conversational video manipulation. Video clips rendered by Gemini Omni feature visible sparkle overlays,
+            which our engine unblends with zero blur.
+          </p>
+          <ul class="model-features">
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Compatible with conversational video edits</li>
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Real-time live tuner with dual preview</li>
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Private processing with zero cloud uploads</li>
+          </ul>
+        </div>
+
+        <!-- Model 4: Google Veo / Veo 3 -->
+        <div class="model-card">
+          <div class="model-card-header">
+            <div class="model-badge badge-video">
+              <iconify-icon icon="ph:video-bold" width="16"></iconify-icon> Cinematic Video
+            </div>
+            <span class="model-format-tag">MP4 · WebM · MOV</span>
+          </div>
+          <h3 class="model-name">Google DeepMind Veo / Veo 3</h3>
+          <p class="model-desc">
+            DeepMind's state-of-the-art cinematic video generation model creates crisp 1080p clips with corner watermark
+            branding. Our tool decodes each frame, removes the watermark mask mathematically, and exports clean video.
+          </p>
+          <ul class="model-features">
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Supports Veo 2 and Veo 3 outputs</li>
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Lossless mathematical reconstruction</li>
+            <li><iconify-icon icon="ph:check-bold"></iconify-icon> Completely free with no subscriptions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Video Watermark Remover Guide -->
+    <section id="video-guide" class="video-guide-section">
+      <div class="video-guide-card">
+        <div class="video-guide-header">
+          <div class="method-badge tool-badge">
+            <iconify-icon icon="ph:video-camera-bold" width="14"></iconify-icon>
+            Gemini Video Watermark Remover
+          </div>
+          <h2 class="video-guide-title">Gemini Video Watermark Remover & Logo Remover</h2>
+          <p class="video-guide-desc">
+            Looking for a fast, free <strong>gemini logo remover from video</strong>? Our browser-based engine applies
+            mathematical alpha unblending to <strong>remove Gemini watermark from video</strong> (Google Flow, Gemini
+            Omni & Veo) frame-by-frame with full audio track preservation and zero blur.
+          </p>
+        </div>
+
+        <div class="video-guide-steps-grid">
+          <div class="video-guide-step">
+            <span class="step-num-pill">1</span>
+            <div class="video-guide-step-content">
+              <strong>Select Video Mode</strong>
+              <p>Switch to the <strong>Video Remover</strong> tab above or click the button below to activate the video
+                canvas.</p>
+            </div>
+          </div>
+
+          <div class="video-guide-step">
+            <span class="step-num-pill">2</span>
+            <div class="video-guide-step-content">
+              <strong>Upload Video Clip</strong>
+              <p>Drag and drop your Google Flow, Gemini Omni, or Veo 3 generated video (supports MP4, WebM, and MOV
+                formats).</p>
+            </div>
+          </div>
+
+          <div class="video-guide-step">
+            <span class="step-num-pill">3</span>
+            <div class="video-guide-step-content">
+              <strong>Frame-by-Frame Unblending</strong>
+              <p>Hardware-accelerated WebCodecs decodes each frame, removing the watermark mask while keeping the
+                original audio track intact.</p>
+            </div>
+          </div>
+
+          <div class="video-guide-step">
+            <span class="step-num-pill">4</span>
+            <div class="video-guide-step-content">
+              <strong>Download Clean MP4</strong>
+              <p>Export your crystal-clear, watermark-free video directly to your device with zero cloud uploads.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-guide-cta">
+          <a href="#panel-video" class="btn btn-primary method-btn" id="btn-cta-video-guide">
+            <iconify-icon icon="ph:video-camera-bold" width="16"></iconify-icon>
+            <span>Open Video Watermark Remover</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+      <h2 class="section-title">Why Choose Our Gemini Logo & Watermark Remover?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <iconify-icon icon="ph:shield-check" class="feature-icon" width="24"></iconify-icon>
+          <div class="feature-card-body">
+            <h3 class="feature-card-title">100% Private & Local</h3>
+            <p class="feature-card-desc">
+              All media is processed completely inside your browser using HTML5 Canvas and WebCodecs. Your photos and
+              videos never get uploaded to any external server.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <iconify-icon icon="ph:cube-transparent" class="feature-icon" width="24"></iconify-icon>
+          <div class="feature-card-body">
+            <h3 class="feature-card-title">Zero Blur Mathematical Precision</h3>
+            <p class="feature-card-desc">
+              Reverses Google Gemini's exact transparent alpha blending formula instead of blurry AI inpainting,
+              restoring 100% of your original pixel clarity.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <iconify-icon icon="ph:video" class="feature-icon" width="24"></iconify-icon>
+          <div class="feature-card-body">
+            <h3 class="feature-card-title">Gemini Video Watermark Remover</h3>
+            <p class="feature-card-desc">
+              Easily remove Gemini watermark from video clips (Gemini Omni, Google Flow & Veo 3) with fast
+              frame-by-frame processing and original audio track preservation.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <iconify-icon icon="ph:sliders-horizontal" class="feature-icon" width="24"></iconify-icon>
+          <div class="feature-card-body">
+            <h3 class="feature-card-title">Live Tuner & Dual Preview</h3>
+            <p class="feature-card-desc">
+              Adjust strength, scale, and offset in real-time. Use the side-by-side zoomed original and cleaned preview
+              windows for exact logo alignment.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <iconify-icon icon="ph:file-image" class="feature-icon" width="24"></iconify-icon>
+          <div class="feature-card-body">
+            <h3 class="feature-card-title">Multi-Format Support</h3>
+            <p class="feature-card-desc">
+              Works effortlessly with PNG, JPG, WebP images, as well as MP4, WebM, and MOV video formats with instant
+              browser downloads.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <iconify-icon icon="ph:lightning" class="feature-icon" width="24"></iconify-icon>
+          <div class="feature-card-body">
+            <h3 class="feature-card-title">No Popups, Popunders, or Redirects</h3>
+            <p class="feature-card-desc">
+              Clean multiple clips back-to-back without annoying ad tabs, forced redirects, sign-ups, or file limits.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section (5 Solid HTML FAQs) -->
+    <section id="faq" class="faq-section">
+      <div class="faq-layout">
+        <div class="faq-header-col">
+          <h2 class="faq-title">Frequently Asked Questions</h2>
+          <p class="faq-subtitle">
+            Everything you need to know about our free, no-popup Gemini watermark and logo remover.
+          </p>
+        </div>
+
+        <div class="faq-list-col">
+          <div class="faq-container">
+            <details class="faq-item">
+              <summary class="faq-question">
+                <div class="faq-q-left">
+                  <span class="faq-num">01</span>
+                  <span>How do I remove the Gemini watermark from images and videos?</span>
+                </div>
+                <iconify-icon icon="ph:caret-down-bold" class="faq-icon" width="16"></iconify-icon>
+              </summary>
+              <div class="faq-answer">
+                Select the <strong>Image Remover</strong> or <strong>Video Remover</strong> tab, upload your Gemini
+                Imagen 3, Nano Banana, Google Flow, Gemini Omni, or Veo 3 file, and click <strong>Try Auto
+                  Detect</strong>.
+                Verify the zoomed preview, fine-tune the sliders if needed, and click <strong>Remove & Export</strong>
+                to download your clean file immediately.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <div class="faq-q-left">
+                  <span class="faq-num">02</span>
+                  <span>Why is mathematical alpha unblending better than AI inpainting?</span>
+                </div>
+                <iconify-icon icon="ph:caret-down-bold" class="faq-icon" width="16"></iconify-icon>
+              </summary>
+              <div class="faq-answer">
+                AI inpainting tools guess what lies beneath the logo, leaving behind blurry patches and smeared
+                textures. Because Google Gemini applies its corner sparkle logo using standard transparency blending,
+                our tool reverses the exact formula
+                <code>Original = (Watermarked - Logo * Alpha) / (1 - Alpha)</code> to recover the original pixels with
+                zero blur.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <div class="faq-q-left">
+                  <span class="faq-num">03</span>
+                  <span>Is this tool free with no popups, popunders, or redirects?</span>
+                </div>
+                <iconify-icon icon="ph:caret-down-bold" class="faq-icon" width="16"></iconify-icon>
+              </summary>
+              <div class="faq-answer">
+                Yes. Unlike other watermark removers that open ad tabs on every click, this tool is 100% free with
+                <strong>no popups, no popunders, no redirects, and no sign-up required</strong>. You can clean multiple
+                images and video clips back-to-back without interruption.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <div class="faq-q-left">
+                  <span class="faq-num">04</span>
+                  <span>What is the difference between the visible Gemini logo and SynthID?</span>
+                </div>
+                <iconify-icon icon="ph:caret-down-bold" class="faq-icon" width="16"></iconify-icon>
+              </summary>
+              <div class="faq-answer">
+                The visible Gemini logo is the semi-transparent 4-point sparkle in the bottom-right corner of generated
+                images and videos—this is what our tool cleans visually. <strong>SynthID</strong> is an imperceptible
+                watermark embedded by Google DeepMind for AI provenance detection; it does not affect visual appearance
+                and is not targeted by this tool.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <div class="faq-q-left">
+                  <span class="faq-num">05</span>
+                  <span>Are my files kept private, and which formats are supported?</span>
+                </div>
+                <iconify-icon icon="ph:caret-down-bold" class="faq-icon" width="16"></iconify-icon>
+              </summary>
+              <div class="faq-answer">
+                All processing runs 100% locally inside your web browser using HTML5 Canvas and WebCodecs—your images
+                and videos are never uploaded to any server. Supported formats include <strong>PNG, JPG, and
+                  WebP</strong>
+                for images, and <strong>MP4, WebM, and MOV</strong> for videos with original audio preserved.
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="footer-content">
+        <p class="footer-credit">
+          © 2026 <a href="https://atheriot.com/" target="_blank" rel="noopener noreferrer"
+            class="footer-author-link"><strong>Atheriot</strong></a> • Gemini Watermark Remover
+        </p>
+
+        <div class="footer-links">
+          <a href="#panel-image" class="footer-link">Image Remover</a>
+          <span class="footer-dot">•</span>
+          <a href="#panel-video" class="footer-link">Video Remover</a>
+          <span class="footer-dot">•</span>
+          <a href="#how-it-works" class="footer-link">How it Works</a>
+          <span class="footer-dot">•</span>
+          <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
+        </div>
+
+        <p class="footer-sub">
+          100% Free, Private & Ad-Free • No Popups, No Popunders, No Redirects • Independent visual
+          cleanup tool—not affiliated with, sponsored by, or endorsed by Google LLC, Google DeepMind, or Gemini.
+          All trademarks belong to their respective owners.
+        </p>
+      </div>
+    </footer>
+  </main>
+
+</body>
+
+</html>
