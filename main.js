@@ -1,5 +1,6 @@
 /*!
  * MIT License
+ * Copyright (c) 2024 AllenK (Kwyshell) - Original reverse alpha-blending method & masks
  * Copyright (c) 2026 Ishara Madushanka
  * Copyright (c) 2026 Atheriot (modifications)
  * Full license: https://geminiwatermarkremover.atheriot.com/LICENSE
