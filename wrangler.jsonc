@@ -1,0 +1,13 @@
+{
+  "name": "gemini-watermark-remover",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./"
+  },
+  "routes": [
+    {
+      "pattern": "geminiwatermarkremover.atheriot.com",
+      "custom_domain": true
+    }
+  ]
+}
